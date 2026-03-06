@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"cd /Users/nick/Desktop/blog-series/live-mermaid-editor && npx tsc --noEmit 2>&1\",\"timeout\":30000,\"description\":\"Type-check live-mermaid-editor with strict disabled\"}",
+  "error": "Exit code 2\nsrc/core.ts(305,8): error TS2709: Cannot use namespace 'Application' as a type.\nsrc/core.ts(326,8): error TS2339: Property 'on' does not exist on type 'WebSocket'.\nsrc/core.ts(363,8): error TS2339: Property 'on' does not exist on type 'WebSocket'.\nsrc/core.ts(379,9): error TS2349: This expression is not callable.\n  No constituent of type 'ResponseType' is callable.\nsrc/core.ts(383,14): error TS2554: Expected 0 arguments, but got 1.\nsrc/core.ts(387,14): error TS2554: Expected 0 argume...",
+  "timestamp": "2026-03-06T07:03:25.105Z",
+  "retry_count": 2
+}
